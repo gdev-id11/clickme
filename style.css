@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: linear-gradient(180deg, cyan, skyblue, white);
+  height: 100vh;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+#counter {
+  font-size: 32px;
+  font-weight: bold;
+  color: black;
+}
+
+#box {
+  width: 120px;
+  height: 120px;
+  background: linear-gradient(360deg, skyblue, cyan);
+  color: white;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  border-radius: 12px;
+  font-family: 'Quicksand', sans-serif;
+  user-select: none;
+}
+@keyframes klik {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.005);
+  }
+}
+#box:active {
+  animation: klik 0.2s ease-out forwards;
+}
